@@ -74,6 +74,7 @@ Every script declares an `@updateURL` pointing to this repository, so your exten
 | **Parabol user filter** | Adds a user selector on Parabol boards to show only the cards of one user. | [Install](https://raw.githubusercontent.com/slashome/userscripts/main/scripts/parabol-user-filter.user.js) |
 | **RGPD auto-refuse** | Refuses every toggle of RGPD/GDPR cookie consent modals and confirms the choice. Each consent provider is one entry of a handlers list, so adding a provider is one more entry. | [Install](https://raw.githubusercontent.com/slashome/userscripts/main/scripts/rgpd-auto-refuse.user.js) |
 | **Trello cost counter for Costello** | Shows the total cost of each Trello list next to its title. See [screenshot](#trello-cost-counter-for-costello). | [Install](https://raw.githubusercontent.com/slashome/userscripts/main/scripts/trello-cost-counter.user.js) |
+| **Video downloader** | Adds a download button on every HTML5 video on any site. Downloads progressive files and HLS (`.m3u8`) streams — including players exposing only a `blob:` URL and live streams — and remuxes them to MP4. | [Install](https://raw.githubusercontent.com/slashome/userscripts/main/scripts/video-downloader.user.js) |
 | **YouTube redirect to Invidious** | Redirects any YouTube watch URL to the same video on Invidious. | [Install](https://raw.githubusercontent.com/slashome/userscripts/main/scripts/youtube-redirect.user.js) |
 
 ## Screenshots
